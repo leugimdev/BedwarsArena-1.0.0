@@ -1,0 +1,12 @@
+min-players: 2
+max-players-per-team: 4
+countdown-seconds: 30
+respawn-seconds: 5
+match-minutes: 30
+generators:
+  iron-seconds: 1
+  gold-seconds: 4
+  diamond-seconds: 20
+  emerald-seconds: 35
+  max-nearby-items: 32
+arenas: {}

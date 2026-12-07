@@ -1,0 +1,14 @@
+name: PortfolioBedWars
+main: me.leugim.com.BedWarsPlugin
+version: 1.0.0
+author: Leugim
+description: Minigame BedWars com arenas configuraveis.
+commands:
+  bedwars:
+    description: Comandos do BedWars
+    aliases: [bw]
+    usage: /bw ajuda
+permissions:
+  bedwars.admin:
+    description: Configurar arenas do BedWars
+    default: op
